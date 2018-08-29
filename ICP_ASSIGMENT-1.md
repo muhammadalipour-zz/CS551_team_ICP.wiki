@@ -34,3 +34,5 @@ As following
 ### * Brackets IDE
 ![](https://github.com/macgenius27/CS551_team_ICP/blob/master/Screenshot%202018-08-23%2019.32.20.png)
 
+### * Node and NPM
+![](https://github.com/macgenius27/CS551_team_ICP/blob/master/Screenshot%202018-08-28%2020.47.13.png)
