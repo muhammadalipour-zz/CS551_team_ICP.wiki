@@ -19,4 +19,4 @@ Created following changes in the Andriod Application
 
 ICP_4 by Group member
 
-![](https://github.com/toadSTL/CS5551_2-2_ICP/wiki/ICP-4)
+[https://github.com/toadSTL/CS5551_2-2_ICP/wiki/ICP-4](Greg ICP4)
