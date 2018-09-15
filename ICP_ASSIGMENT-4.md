@@ -6,7 +6,7 @@ Created following changes in the Andriod Application
 
 # Translate class
 
-https://github.com/macgenius27/CS551_team_ICP/blob/master/4-TranslateActivity.png
+![](https://github.com/macgenius27/CS551_team_ICP/blob/master/4-TranslateActivity.png)
 
 # Content Translate XML
 
